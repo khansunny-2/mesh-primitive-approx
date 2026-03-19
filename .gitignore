@@ -1,0 +1,23 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment and local tooling
+.venv/
+venv/
+env/
+
+# Runtime outputs
+output/
+detector.obj
+visualize.obj
+segementation.obj
+segementation_kettle.obj
+
+# Generated intermediate exports under input assets
+input_obj/*_outputs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
